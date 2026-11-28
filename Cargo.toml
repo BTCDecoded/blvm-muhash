@@ -17,5 +17,4 @@ path = "src/lib.rs"
 [dependencies]
 sha2 = "=0.10.9"
 hex = "=0.4.3"
-chacha20 = "0.9"
-cipher = "0.4"
+chacha20 = "=0.10.2"
